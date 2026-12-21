@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /admin
 
 Sitemap: https://hamza-travel-agency.vercel.app/sitemap.xml
